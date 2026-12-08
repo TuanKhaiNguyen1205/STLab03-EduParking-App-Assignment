@@ -1,0 +1,63 @@
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31m [ 82%]
+[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[32m.[0m[31m                                                          [100%][0m
+================================== FAILURES ===================================
+[1m[31mE   assert 2 == 1[0m
+[1m[31m     +  where 2 = parked_hours(datetime.datetime(2026, 12, 1, 8, 0), datetime.datetime(2026, 12, 1, 9, 0))[0m
+[1m[31m     +    where datetime.datetime(2026, 12, 1, 8, 0) = <test_functions.TestReq02ParkedHours object at 0x0000027DF819C8D0>.IN[0m
+[1m[31mc:\Users\Admin\Downloads\stlab03_work\test_functions.py[0m:70: assert 2 == 1
+[1m[31mE   assert 3 == 2[0m
+[1m[31m     +  where 3 = parked_hours(datetime.datetime(2026, 12, 1, 8, 0), datetime.datetime(2026, 12, 1, 10, 0))[0m
+[1m[31m     +    where datetime.datetime(2026, 12, 1, 8, 0) = <test_functions.TestReq02ParkedHours object at 0x0000027DF8137350>.IN[0m
+[1m[31mc:\Users\Admin\Downloads\stlab03_work\test_functions.py[0m:70: assert 3 == 2
+[1m[31mE   AssertionError: assert True is False[0m
+[1m[31m     +  where True = can_enter('59A-12345')[0m
+[1m[31m     +    where can_enter = <parking_app.ParkingLot object at 0x0000027DF816E9F0>.can_enter[0m
+[1m[31m     +      where <parking_app.ParkingLot object at 0x0000027DF816E9F0> = <test_parking_lot.TestReq06CanEnter object at 0x0000027DF816DD90>.lot[0m
+[1m[31m     +    and   '59A-12345' = <test_parking_lot.TestReq06CanEnter object at 0x0000027DF816DD90>.plate[0m
+[1m[31mc:\Users\Admin\Downloads\stlab03_work\test_parking_lot.py[0m:52: AssertionError: assert True is False
+[1m[31mE   Failed: DID NOT RAISE ValueError[0m
+[1m[31mc:\Users\Admin\Downloads\stlab03_work\test_parking_lot.py[0m:66: Failed: DID NOT RAISE ValueError
+[1m[31mE   assert 2 == 1[0m
+[1m[31m     +  where 2 = <parking_app.ParkingLot object at 0x0000027DF827D810>.occupied[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x0000027DF827D810> = <test_parking_lot.TestReq09DuplicateCheckIn object at 0x0000027DF81E8550>.lot[0m
+[1m[31mc:\Users\Admin\Downloads\stlab03_work\test_parking_lot.py[0m:162: assert 2 == 1
+[1m[31mE   assert 7000 == 5000[0m
+[1m[31mc:\Users\Admin\Downloads\stlab03_work\test_parking_lot.py[0m:236: assert 7000 == 5000
+[1m[31mE   assert 5000 == 55000[0m
+[1m[31m     +  where 5000 = <parking_app.ParkingLot object at 0x0000027DF82AEED0>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x0000027DF82AEED0> = <test_parking_lot.TestReq12LostTicket object at 0x0000027DF8226520>.lot[0m
+[1m[31mc:\Users\Admin\Downloads\stlab03_work\test_parking_lot.py[0m:321: assert 5000 == 55000
+[1m[31mE   assert 20000 == 70000[0m
+[1m[31m     +  where 20000 = <parking_app.ParkingLot object at 0x0000027DF827A950>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x0000027DF827A950> = <test_parking_lot.TestReq12LostTicket object at 0x0000027DF8226650>.lot[0m
+[1m[31mc:\Users\Admin\Downloads\stlab03_work\test_parking_lot.py[0m:321: assert 20000 == 70000
+[1m[31mE   assert 15000 == 65000[0m
+[1m[31m     +  where 15000 = <parking_app.ParkingLot object at 0x0000027DF826B850>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x0000027DF826B850> = <test_parking_lot.TestReq12LostTicket object at 0x0000027DF816DFD0>.lot[0m
+[1m[31mc:\Users\Admin\Downloads\stlab03_work\test_parking_lot.py[0m:334: assert 15000 == 65000
+[1m[31mE   assert 30000 == 80000[0m
+[1m[31m     +  where 30000 = <parking_app.ParkingLot object at 0x0000027DF82AF050>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x0000027DF82AF050> = <test_parking_lot.TestReq12LostTicket object at 0x0000027DF819DAE0>.lot[0m
+[1m[31mc:\Users\Admin\Downloads\stlab03_work\test_parking_lot.py[0m:354: assert 30000 == 80000
+[1m[31mE   assert 200000 == 250000[0m
+[1m[31m     +  where 200000 = <parking_app.ParkingLot object at 0x0000027DF82AFED0>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x0000027DF82AFED0> = <test_parking_lot.TestReq12LostTicket object at 0x0000027DF819D9D0>.lot[0m
+[1m[31mc:\Users\Admin\Downloads\stlab03_work\test_parking_lot.py[0m:354: assert 200000 == 250000
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.0-final-0 _______________
+
+Coverage JSON written to file reports\v1\coverage.json
+- Generated html report: file:///c:/Users/Admin/Downloads/stlab03_work/reports/v1/pytest_report.html -
+[36m[1m=========================== short test summary info ===========================[0m
+[31mFAILED[0m test_functions.py::[1mTestReq02ParkedHours::test_edge_hour_boundaries[60-1][0m - assert 2 == 1
+[31mFAILED[0m test_functions.py::[1mTestReq02ParkedHours::test_edge_hour_boundaries[120-2][0m - assert 3 == 2
+[31mFAILED[0m test_parking_lot.py::[1mTestReq06CanEnter::test_edge_debt_around_100000[100000-False][0m - AssertionError: assert True is False
+[31mFAILED[0m test_parking_lot.py::[1mTestReq06CanEnter::test_negative_not_allowed_checkin[59A-12345-False-100000][0m - Failed: DID NOT RAISE ValueError
+[31mFAILED[0m test_parking_lot.py::[1mTestReq09DuplicateCheckIn::test_negative_duplicate_checkin_keeps_occupied[0m - assert 2 == 1
+[31mFAILED[0m test_parking_lot.py::[1mTestReq10CheckOut::test_edge_fee_around_four_hours[240-5000][0m - assert 7000 == 5000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_positive_lost_ticket_updates_revenue[MOTORBIKE-55000][0m - assert 5000 == 55000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_positive_lost_ticket_updates_revenue[CAR-70000][0m - assert 20000 == 70000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_positive_lost_ticket_adds_to_old_revenue[0m - assert 15000 == 65000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_edge_lost_ticket_with_maximum_parking_fee[MOTORBIKE-18-80000][0m - assert 30000 == 80000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_edge_lost_ticket_with_maximum_parking_fee[CAR-21-250000][0m - assert 200000 == 250000
+[31m[31m[1m11 failed[0m, [32m76 passed[0m[31m in 0.18s[0m[0m
